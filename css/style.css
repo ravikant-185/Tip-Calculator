@@ -1,0 +1,80 @@
+ body {
+   font-family: "Poppins", sans-serif;
+   margin: 0;
+   padding: 0;
+   height: 100vh;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   background: linear-gradient(135deg, #667eea, #764ba2);
+ }
+
+ /* Glassmorphism card */
+ .container {
+   background: rgba(255, 255, 255, 0.15);
+   border-radius: 20px;
+   padding: 30px;
+   width: 350px;
+   box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+   backdrop-filter: blur(12px);
+   color: #fff;
+   text-align: center;
+ }
+
+ h1 {
+   font-size: 26px;
+   margin-bottom: 10px;
+   font-weight: 600;
+ }
+
+ p {
+   font-size: 14px;
+   margin-bottom: 20px;
+   opacity: 0.8;
+ }
+
+ label {
+   display: block;
+   margin: 15px 0 5px;
+   text-align: left;
+   font-size: 14px;
+   font-weight: 500;
+ }
+
+ input {
+   width: 100%;
+   padding: 12px;
+   border-radius: 12px;
+   border: none;
+   outline: none;
+   font-size: 16px;
+   margin-bottom: 10px;
+   box-sizing: border-box;
+ }
+
+ button {
+   width: 100%;
+   padding: 14px;
+   margin-top: 15px;
+   background: linear-gradient(135deg, #43cea2, #185a9d);
+   color: white;
+   border: none;
+   border-radius: 12px;
+   font-size: 16px;
+   font-weight: 600;
+   cursor: pointer;
+   transition: 0.3s;
+ }
+
+ button:hover {
+   transform: translateY(-2px);
+   box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+ }
+
+ #total {
+   margin-top: 20px;
+   font-size: 20px;
+   font-weight: 700;
+   color: #fff;
+   display: block;
+ }

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tip Calculator</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+  <header>
+    <div class="container">
+      <h1>Tip Calculator</h1>
+      <p>Enter the bill amount and tip percentage to calculate the total.</p>
+
+      <label for="bill">Bill amount:</label>
+      <input type="number" id="bill" min="10" max="1000" placeholder="Enter bill amount">
+
+      <label for="tip">Tip percentage:</label>
+      <input type="number" id="tip" min="1" max="100" placeholder="Enter tip %">
+
+      <button type="button" id="button">CALCULATE</button>
+
+      <span id="total">Total: $0.00</span>
+    </div>
+  </header>
+
+  <script>
+    document.getElementById("button").addEventListener("click", function () {
+      let bill = parseFloat(document.getElementById("bill").value);
+      let tipPercent = parseFloat(document.getElementById("tip").value);
+
+      if (isNaN(bill) || isNaN(tipPercent) || bill <= 0 || tipPercent < 0) {
+        alert("Please enter valid numbers.");
+        return;
+      }
+
+      let tipAmount = bill * (tipPercent / 100);
+      let total = bill + tipAmount;
+
+      document.getElementById("total").textContent = `Total: $${total.toFixed(2)}`;
+    });
+  </script>
+</body>
+
+</html>
